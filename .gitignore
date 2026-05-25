@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files (as noted in your structure, DVC handles this)
+data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
